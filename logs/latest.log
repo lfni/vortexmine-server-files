@@ -1,0 +1,181 @@
+[07:01:07] [Server thread/INFO]: Starting minecraft server version 1.8.8
+[07:01:07] [Server thread/INFO]: Loading properties
+[07:01:07] [Server thread/INFO]: Default game type: SURVIVAL
+[07:01:07] [Server thread/INFO]: This server is running PandaSpigot version git-PandaSpigot-174 (MC: 1.8.8) (Implementing API version 1.8.8-R0.1-SNAPSHOT) (Git: 149bc15)
+[07:01:07] [Server thread/INFO]: Debug logging is disabled
+[07:01:07] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[07:01:07] [Server thread/INFO]: Using 4 threads for Netty based IO
+[07:01:07] [Server thread/INFO]: Spigot Timings: true - Verbose: true - Interval: 5m - Length: 60m
+[07:01:07] [Server thread/INFO]: Data value allowed items: 
+[07:01:07] [Server thread/INFO]: Generating keypair
+[07:01:07] [Server thread/INFO]: Starting Minecraft server on *:25565
+[07:01:07] [Server thread/INFO]: Using default channel type
+[07:01:07] [Server thread/INFO]: Set PluginClassLoader as parallel capable
+[07:01:08] [Server thread/INFO]: [ServersNPC] Loading ServersNPC v5.2
+[07:01:08] [Server thread/INFO]: [BedWars1058] Loading BedWars1058 v25.2
+[07:01:08] [Server thread/INFO]: [BedWars1058] Loading support for paper/spigot: v1_8_R3
+[07:01:09] [Server thread/INFO]: [BedWars1058-MapSelector] Loading BedWars1058-MapSelector v1.5.0
+[07:01:09] [Server thread/INFO]: [BedWars1058-PopUpTowers] Loading BedWars1058-PopUpTowers v0.7
+[07:01:09] [Server thread/INFO]: [Bedwars1058-RushMode] Loading Bedwars1058-RushMode v1.2
+[07:01:09] [Server thread/INFO]: [BW1058-ItemRotation] Loading BW1058-ItemRotation v1.3
+[07:01:09] [Server thread/INFO]: [BedWars1058-Ultimate] Loading BedWars1058-Ultimate v1.2.3
+[07:01:09] [Server thread/INFO]: [BedWars1058-PlayAgain] Loading BedWars1058-PlayAgain v2.1.1
+[07:01:09] [Server thread/INFO]: [BedWars1058-Compass] Loading BedWars1058-Compass v1.4.3
+[07:01:09] [Server thread/INFO]: [BedWars1058-AntiDrop] Loading BedWars1058-AntiDrop v1.2.1
+[07:01:09] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[07:01:09] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[07:01:09] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[07:01:09] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[07:01:09] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[07:01:09] [Server thread/INFO]: Preparing level "world"
+[07:01:09] [Server thread/INFO]: -------- World Settings For [world] --------
+[07:01:09] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[07:01:09] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[07:01:09] [Server thread/INFO]: View Distance: 10
+[07:01:09] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[07:01:09] [Server thread/INFO]: Experience Merge Radius: 3.0
+[07:01:09] [Server thread/INFO]: Anti X-Ray: true
+[07:01:09] [Server thread/INFO]: 	Engine Mode: 1
+[07:01:09] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[07:01:09] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[07:01:09] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[07:01:09] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[07:01:09] [Server thread/INFO]: Clear tick list: false
+[07:01:09] [Server thread/INFO]: Random Lighting Updates: false
+[07:01:09] [Server thread/INFO]: Structure Info Saving: true
+[07:01:09] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[07:01:09] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[07:01:09] [Server thread/INFO]: Cane Growth Modifier: 100%
+[07:01:09] [Server thread/INFO]: Melon Growth Modifier: 100%
+[07:01:09] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[07:01:09] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[07:01:09] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[07:01:09] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[07:01:09] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[07:01:09] [Server thread/INFO]: Max TNT Explosions: 100
+[07:01:09] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[07:01:09] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[07:01:09] [Server thread/INFO]: Mob Spawn Range: 4
+[07:01:09] [Server thread/INFO]: Max Entity Collisions: 8
+[07:01:09] [Server thread/INFO]: Sending up to 10 chunks per packet
+[07:01:09] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[07:01:09] [Server thread/INFO]: Item Merge Radius: 2.5
+[07:01:09] [Server thread/INFO]: Item Despawn Rate: 6000
+[07:01:09] [Server thread/INFO]: -------- World Settings For [world] --------
+[07:01:09] [Server thread/INFO]: Squids will spawn between Y: 45.0 and Y: 63.0
+[07:01:09] [Server thread/INFO]: Living Entity Despawn Ranges:  Soft: 32 Hard: 128
+[07:01:09] [Server thread/INFO]: Max height for cactus growth 3. Max height for reed growth 3
+[07:01:09] [Server thread/INFO]: Allow undead horse types to be leashed: false
+[07:01:09] [Server thread/INFO]: Player blocking damage multiplier set to 0.5
+[07:01:09] [Server thread/INFO]: WorldServer TickNextTick cap set at 10000
+[07:01:09] [Server thread/INFO]: WorldServer TickNextTickList cap always processes redstone: false
+[07:01:09] [Server thread/INFO]: World async lighting: false
+[07:01:09] [Server thread/INFO]: Keep spawn chunk loaded: true
+[07:01:09] [Server thread/INFO]: Remove invalid mob spawner tile entities: true
+[07:01:09] [Server thread/INFO]: Water over lava flow speed: 5
+[07:01:09] [Server thread/INFO]: Fix TNT cannons: false
+[07:01:10] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[07:01:10] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[07:01:10] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[07:01:10] [Server thread/INFO]: View Distance: 10
+[07:01:10] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[07:01:10] [Server thread/INFO]: Experience Merge Radius: 3.0
+[07:01:10] [Server thread/INFO]: Anti X-Ray: true
+[07:01:10] [Server thread/INFO]: 	Engine Mode: 1
+[07:01:10] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[07:01:10] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[07:01:10] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[07:01:10] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[07:01:10] [Server thread/INFO]: Clear tick list: false
+[07:01:10] [Server thread/INFO]: Random Lighting Updates: false
+[07:01:10] [Server thread/INFO]: Structure Info Saving: true
+[07:01:10] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[07:01:10] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[07:01:11] [Server thread/INFO]: Cane Growth Modifier: 100%
+[07:01:11] [Server thread/INFO]: Melon Growth Modifier: 100%
+[07:01:11] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[07:01:11] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[07:01:11] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[07:01:11] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[07:01:11] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[07:01:11] [Server thread/INFO]: Max TNT Explosions: 100
+[07:01:11] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[07:01:11] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[07:01:11] [Server thread/INFO]: Mob Spawn Range: 4
+[07:01:11] [Server thread/INFO]: Max Entity Collisions: 8
+[07:01:11] [Server thread/INFO]: Sending up to 10 chunks per packet
+[07:01:11] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[07:01:11] [Server thread/INFO]: Item Merge Radius: 2.5
+[07:01:11] [Server thread/INFO]: Item Despawn Rate: 6000
+[07:01:11] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[07:01:11] [Server thread/INFO]: Squids will spawn between Y: 45.0 and Y: 63.0
+[07:01:11] [Server thread/INFO]: Living Entity Despawn Ranges:  Soft: 32 Hard: 128
+[07:01:11] [Server thread/INFO]: Max height for cactus growth 3. Max height for reed growth 3
+[07:01:11] [Server thread/INFO]: Allow undead horse types to be leashed: false
+[07:01:11] [Server thread/INFO]: Player blocking damage multiplier set to 0.5
+[07:01:11] [Server thread/INFO]: WorldServer TickNextTick cap set at 10000
+[07:01:11] [Server thread/INFO]: WorldServer TickNextTickList cap always processes redstone: false
+[07:01:11] [Server thread/INFO]: World async lighting: false
+[07:01:11] [Server thread/INFO]: Keep spawn chunk loaded: true
+[07:01:11] [Server thread/INFO]: Remove invalid mob spawner tile entities: true
+[07:01:11] [Server thread/INFO]: Water over lava flow speed: 5
+[07:01:11] [Server thread/INFO]: Fix TNT cannons: false
+[07:01:11] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[07:01:11] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[07:01:11] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[07:01:11] [Server thread/INFO]: View Distance: 10
+[07:01:11] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[07:01:11] [Server thread/INFO]: Experience Merge Radius: 3.0
+[07:01:11] [Server thread/INFO]: Anti X-Ray: true
+[07:01:11] [Server thread/INFO]: 	Engine Mode: 1
+[07:01:11] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[07:01:11] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[07:01:11] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[07:01:11] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[07:01:11] [Server thread/INFO]: Clear tick list: false
+[07:01:11] [Server thread/INFO]: Random Lighting Updates: false
+[07:01:11] [Server thread/INFO]: Structure Info Saving: true
+[07:01:11] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[07:01:11] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[07:01:11] [Server thread/INFO]: Cane Growth Modifier: 100%
+[07:01:11] [Server thread/INFO]: Melon Growth Modifier: 100%
+[07:01:11] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[07:01:11] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[07:01:11] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[07:01:11] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[07:01:11] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[07:01:11] [Server thread/INFO]: Max TNT Explosions: 100
+[07:01:11] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[07:01:11] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[07:01:11] [Server thread/INFO]: Mob Spawn Range: 4
+[07:01:11] [Server thread/INFO]: Max Entity Collisions: 8
+[07:01:11] [Server thread/INFO]: Sending up to 10 chunks per packet
+[07:01:11] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[07:01:11] [Server thread/INFO]: Item Merge Radius: 2.5
+[07:01:11] [Server thread/INFO]: Item Despawn Rate: 6000
+[07:01:11] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[07:01:11] [Server thread/INFO]: Squids will spawn between Y: 45.0 and Y: 63.0
+[07:01:11] [Server thread/INFO]: Living Entity Despawn Ranges:  Soft: 32 Hard: 128
+[07:01:11] [Server thread/INFO]: Max height for cactus growth 3. Max height for reed growth 3
+[07:01:11] [Server thread/INFO]: Allow undead horse types to be leashed: false
+[07:01:11] [Server thread/INFO]: Player blocking damage multiplier set to 0.5
+[07:01:11] [Server thread/INFO]: WorldServer TickNextTick cap set at 10000
+[07:01:11] [Server thread/INFO]: WorldServer TickNextTickList cap always processes redstone: false
+[07:01:11] [Server thread/INFO]: World async lighting: false
+[07:01:11] [Server thread/INFO]: Keep spawn chunk loaded: true
+[07:01:11] [Server thread/INFO]: Remove invalid mob spawner tile entities: true
+[07:01:11] [Server thread/INFO]: Water over lava flow speed: 5
+[07:01:11] [Server thread/INFO]: Fix TNT cannons: false
+[07:01:11] [Server thread/INFO]: Preparing start region for level 0 (Seed: 0)
+[07:01:12] [Server thread/INFO]: Preparing start region for level 1 (Seed: -1724308166003230730)
+[07:01:13] [Server thread/INFO]: Preparing spawn area: 83%
+[07:01:13] [Server thread/INFO]: Preparing start region for level 2 (Seed: -1724308166003230730)
+[07:01:13] [Server thread/INFO]: [ServersNPC] Enabling ServersNPC v5.2
+[07:01:13] [Server thread/INFO]: [BedWars1058] Enabling BedWars1058 v25.2
+[07:01:13] [Server thread/INFO]: [BedWars1058] Using internal world restore system.
+[07:01:13] [Server thread/WARN]: [BedWars1058] There isn't any map called 3v.3v.3v.3v
+[07:01:13] [Server thread/WARN]: [BedWars1058] There isn't any map called 4v.4v.4v.4v
+[07:01:13] [Server thread/INFO]: [BedWars1058] Arena bedwars1 was added to the enable queue.
+[07:01:13] [Server thread/INFO]: [BedWars1058] Loading arena: bedwars1
+[07:01:13] [Server thread/INFO]: [BedWars1058] Arena doubles was added to the enable queue.
+[07:01:13] [Server thread/INFO]: [BedWars1058] Arena solo was added to the enable queue.
